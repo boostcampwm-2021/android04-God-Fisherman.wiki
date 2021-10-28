@@ -11,6 +11,11 @@
 - 기술 feature 리스트
 - 디자인 명세서
 
+## 📣 개발 룰 (Editing,,,)
+- [Github 사용 규칙](https://github.com/boostcampwm-2021/android04-God-Fisherman/wiki/%F0%9F%93%A2-Github-%EC%82%AC%EC%9A%A9-%EA%B7%9C%EC%B9%99)
+- 코드 & 커밋 메세지 컨벤션
+- 개발 환경
+
 ***
 ### ⛳ 그라운드 룰
 [그라운드 룰](https://github.com/boostcampwm-2021/android04-God-Fisherman/wiki/%E2%9B%B3-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
