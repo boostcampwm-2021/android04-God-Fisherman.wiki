@@ -1,7 +1,13 @@
 ### 📜기획서
-- 요구사항 명세서
+- 기능적 요구사항 명세서
 - 비기능적 요구사항 명세서
-- 디자인
+- 기술 feature 리스트
+- 디자인 명세서
+
+### 📣 개발 룰 (Editing,,,)
+- [Github 사용 규칙](https://github.com/boostcampwm-2021/android04-God-Fisherman/wiki/%F0%9F%93%A2-Github-%EC%82%AC%EC%9A%A9-%EA%B7%9C%EC%B9%99)
+- 코드 & 커밋 메세지 컨벤션
+- 개발 환경
 
 ***
 ### ⛳ 그라운드 룰
