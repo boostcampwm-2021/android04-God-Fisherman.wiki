@@ -6,9 +6,9 @@
 | 구윤경 | 김세진 | 박치윤 | 전종현 |
 
 ## 📜기획서 (Editing,,,)
-- 기능적 요구사항 명세서
-- 비기능적 요구사항 명세서
-- 기술 feature 리스트
+- [기능적 요구사항 명세서](https://docs.google.com/spreadsheets/d/1S9g3Rtx0MghBiyrw4oAai_1Bkvsoel1huDcLSafb4p8/edit#gid=818272064)
+- [비기능적 요구사항 명세서](https://docs.google.com/spreadsheets/d/1S9g3Rtx0MghBiyrw4oAai_1Bkvsoel1huDcLSafb4p8/edit#gid=1674846761)
+- [기술 Feature 리스트](https://docs.google.com/spreadsheets/d/1S9g3Rtx0MghBiyrw4oAai_1Bkvsoel1huDcLSafb4p8/edit#gid=1705278728)
 - 디자인 명세서
 
 ## 📣 개발 룰 (Editing,,,)
