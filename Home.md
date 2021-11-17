@@ -11,11 +11,14 @@
 - [기술 Feature 리스트](https://docs.google.com/spreadsheets/d/1S9g3Rtx0MghBiyrw4oAai_1Bkvsoel1huDcLSafb4p8/edit#gid=1705278728)
 - [디자인 명세서](https://www.figma.com/file/HQe5M1xXRFuaBiiCzPSdvD/%EA%B7%B8%EB%AC%BC%EC%9E%A0?node-id=135%3A623)
 
-## 📣 개발 룰 (Editing,,,)
+## 📣 개발 룰
 - [Github 사용 규칙](https://github.com/boostcampwm-2021/android04-God-Fisherman/wiki/%F0%9F%93%A2-Github-%EC%82%AC%EC%9A%A9-%EA%B7%9C%EC%B9%99)
-- 코드 & 커밋 메세지 컨벤션
+- [코드 & 커밋 메세지 컨벤션](https://github.com/boostcampwm-2021/android04-God-Fisherman/wiki/%EC%BD%94%EB%93%9C-&-%EC%BB%A4%EB%B0%8B-&-PR-%EB%A9%94%EC%84%B8%EC%A7%80-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - 개발 환경
 
+![https://img.shields.io/badge/AndroidStudio-Arctic%20Fox%202020.3.1%20Patch3-green?logo=AndroidStudio](https://img.shields.io/badge/AndroidStudio-Arctic%20Fox%202020.3.1%20Patch3-green?logo=AndroidStudio) ![https://img.shields.io/badge/Android-Android%20Marshmallow%20(API23)-lightgreen?logo=Android](https://img.shields.io/badge/Android-Android%20Marshmallow%20(API23)-lightgreen?logo=Android) ![https://img.shields.io/badge/Kotlin-1.5.31-orange?logo=Kotlin](https://img.shields.io/badge/Kotlin-1.5.31-orange?logo=Kotlin)
+
+![https://img.shields.io/badge/macOS-12.0.1-white?logo=macOS](https://img.shields.io/badge/macOS-12.0.1-white?logo=macOS) ![https://img.shields.io/badge/Windows-10-blue?logo=Windows](https://img.shields.io/badge/Windows-10-blue?logo=Windows)
 ***
 ### ⛳ 그라운드 룰
 [그라운드 룰](https://github.com/boostcampwm-2021/android04-God-Fisherman/wiki/%E2%9B%B3-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
