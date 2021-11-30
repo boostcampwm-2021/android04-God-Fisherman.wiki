@@ -1,4 +1,4 @@
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/4fe9fd67-f5c6-48df-b52a-a32505dd00b3/Untitled.png)
+<p align="center"><img src="https://user-images.githubusercontent.com/38002959/144003942-67ab6ed5-21a9-4da7-acf1-ec9488599453.png" width="800px"><p/>
 
 > 그물잠🐟 은 어플이 종료되어도 스톱워치 실행이 유지되고, 사용자와 상호작용 할 수 있도록 Foreground Servicie를 사용하였습니다
 > 
@@ -12,7 +12,7 @@
     - 어플이 실행되면 Service를 종료하고, 어플에서 이어서 기능을 실행하기
 - 위의 요구사항을 구현하기 위해 Foreground Service를 사용하였고, 아래와 같은 흐름으로 구현하였습니다.
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/8955fbe1-cf62-4b0e-9421-38c215154e2b/Untitled.png)
+<p align="center"><img src="https://user-images.githubusercontent.com/38002959/144003898-18ff1d12-9b15-47a2-9907-064b86693638.png" width="800px"><p/>
 
 ### 🤷‍♂️ Develop detail
 
