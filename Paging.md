@@ -1,4 +1,4 @@
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/978d7af6-2d74-4673-b1bb-edab44049e20/Untitled.png)
+<p align="center"><img src="https://user-images.githubusercontent.com/38002959/144005575-5da69ae3-e29b-41ba-854c-d7241b269bf0.png"></p>
 
 > 그물잠🐟 은 성능, 메모리, 비용 적인 측면을 고려하여 Paging을 구현하였습니다.
 > 
