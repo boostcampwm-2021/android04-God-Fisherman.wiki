@@ -1,4 +1,4 @@
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/f6e5a997-a5b5-4360-bb77-00e51d4f0394/Untitled.png)
+<p align="center"><img src="https://user-images.githubusercontent.com/38002959/144005452-4464446d-2323-45f3-9315-0edbbe2a91db.png" width="600px"></p>
 
 > 그물잠🐟 은 네트워크 연결이 끊긴 상황에서도 마지막으로 로드한 데이터를 표시하도록 Offline Caching 전략을 수립하였습니다!
 > 
