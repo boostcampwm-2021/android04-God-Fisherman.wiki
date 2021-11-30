@@ -1,4 +1,4 @@
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/83056fb1-0720-4529-a72d-6199df3b04e4/Untitled.png)
+<p align="center"><img src="https://user-images.githubusercontent.com/38002959/144005207-f8efce18-eba0-46dc-9bb2-eb2001d8804e.png" width="600px"></p>
 
 > 그물잠🐟 은 클래스 마다 필요한 의존성을 주입받기 위해서 Hilt 를 사용했습니다!
 > 
