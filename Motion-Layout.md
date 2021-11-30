@@ -10,7 +10,7 @@
 
 ### 🤷‍♂️ MotionLayout?
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/1074a82e-45a3-4028-926b-6df05c4f5738/Untitled.png)
+<p align="center"><img src="https://user-images.githubusercontent.com/38002959/144005347-83899300-444b-4294-8e1d-c3904a3d6de1.png" widht="600px"></p>
 
 - ConstraintLayout 을 MotionLayout 으로 변환할 수 있고, MotionScene에 모션에 대한 정보를 담는다.
 - 두개 이상의 ConstraintSet을 생성하고, 이들 사이의 Transition 을 선언 함으로서 모션을 구현할 수 있다.
