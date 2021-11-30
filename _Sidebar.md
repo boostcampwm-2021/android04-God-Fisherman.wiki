@@ -14,3 +14,7 @@
 
 ### ✨스크럼 기록 / 스프린트 계획 / 주간 회고
 [스크럼 기록](https://github.com/boostcampwm-2021/android04-God-Fisherman/wiki/%F0%9F%A4%A9-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B8%B0%EB%A1%9D---%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D)
+
+***
+### 기술 특장점
+[기술 특장점](https://github.com/boostcampwm-2021/android04-God-Fisherman/wiki/기술-특장점)
