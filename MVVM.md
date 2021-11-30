@@ -22,7 +22,7 @@
 
 `MVVM`
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/fe61f4ee-b706-43f8-8ce5-25b4287f4f67/Untitled.png)
+![MVVM](https://user-images.githubusercontent.com/38002959/144003464-bfc9b6c6-bd5f-4a65-9fe2-6210ffa7ff94.png)
 
 - ViewModel에서 대부분의 View 관련 비즈니스 로직을 처리, View에서 비즈니스 로직 처리의 최소화
 - View는 ViewModel을 참조하지만 ViewModel은 View를 참조하지 않음
