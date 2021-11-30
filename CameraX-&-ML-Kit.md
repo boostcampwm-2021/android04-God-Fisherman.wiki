@@ -1,6 +1,6 @@
-![mlkit01_01.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/cbd29dc4-a1d9-4d4c-b085-513d43bd0d6d/mlkit01_01.png)
-
-![1*2eT4Nqh-6u6yVzg5Tenw5Q.jpeg](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/09c34ce1-77e3-49da-8711-08fc7f95c137/12eT4Nqh-6u6yVzg5Tenw5Q.jpeg)
+|**CameraX**|**MLKit**|
+|-----------|---------|
+|<img src="https://user-images.githubusercontent.com/38002959/144004648-87eedd82-b785-4c13-b208-f984cbb44d51.png" height="300px">|<img src="https://user-images.githubusercontent.com/38002959/144004656-9f8e3a9c-d503-4fd5-a44a-61ad04c24a81.jpeg" height ="300px">|
 
 > 그물잠🐟 은 주요기능 중 하나인 물고기 인식 및 길이 계산을 위해서 CameraX & ML Kit을 사용하였습니다.
 > 
