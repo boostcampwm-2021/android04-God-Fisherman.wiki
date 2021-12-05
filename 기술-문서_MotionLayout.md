@@ -344,4 +344,4 @@ for (constraintSetId in motionLayout.constraintSetIds) {
 
 이런 방식으로 모션의 특정 상태에 존재하는 뷰의 속성을 수정할 수 있다.
 
-이 [부분](https://www.notion.so/MotionLayout-0331aae6477c4629a654474040d27517)을 공식 문서에는 자세히 나와있지 않아서 직접 문제를 마주하고 해결한 내용을 토대로 정리한 것이라 정확한 이론적 접근은 아닐 수 있지만, 이렇게 추측할 수 있었음.
+이 [부분](https://github.com/boostcampwm-2021/android04-God-Fisherman/wiki/%EA%B8%B0%EC%88%A0-%EB%AC%B8%EC%84%9C_MotionLayout#:~:text=%EB%AA%A8%EC%85%98%EC%9D%B4%20%EB%8F%99%EC%9E%91%ED%95%98%EA%B2%8C%20%EB%90%9C%EB%8B%A4.-,%EB%AA%A8%EC%85%98%20%EB%A0%88%EC%9D%B4%EC%95%84%EC%9B%83%20%EB%82%B4%EC%9D%98%20%EB%B7%B0%20%EC%86%8D%EC%84%B1%20%EB%B3%80%EA%B2%BD,-%ED%8A%B9%EC%88%98%ED%95%9C%20%EC%A1%B0%EA%B1%B4%EC%97%90%20%EB%94%B0%EB%9D%BC)을 공식 문서에는 자세히 나와있지 않아서 직접 문제를 마주하고 해결한 내용을 토대로 정리한 것이라 정확한 이론적 접근은 아닐 수 있지만, 이렇게 추측할 수 있었음.
