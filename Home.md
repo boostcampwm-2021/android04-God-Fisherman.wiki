@@ -28,6 +28,10 @@
 ### 기술 특장점
 [기술 특장점](https://github.com/boostcampwm-2021/android04-God-Fisherman/wiki/기술-특장점)
 
+### 기술 문서
+- [CameraX & MLKit](https://github.com/boostcampwm-2021/android04-God-Fisherman/wiki/%EA%B8%B0%EC%88%A0-%EB%AC%B8%EC%84%9C_CameraX&MLKit)
+- [포그라운드 서비스](https://github.com/boostcampwm-2021/android04-God-Fisherman/wiki/%EA%B8%B0%EC%88%A0-%EB%AC%B8%EC%84%9C_%ED%8F%AC%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EC%84%9C%EB%B9%84%EC%8A%A4)
+
 
 ***
 ### ⛳ 그라운드 룰
