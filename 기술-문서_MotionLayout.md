@@ -35,8 +35,8 @@ property animation, TransitionManger, CoordinatorLayout 의 혼합체라고 할 
         app:layoutDescription="@xml/scene_01">
 
         <View
-					...
-				 />
+	    ...
+	/>
 
 </androidx.constraintlayout.motion.widget.MotionLayout>
 ```
@@ -57,7 +57,7 @@ IDE 에서 XML design 탭에 들어가서 바꿀수도 있다.
             motion:duration="1000">
             <OnSwipe
                 motion:touchAnchorId="@+id/button"
-								motion:touchAnchorSide="right"
+		motion:touchAnchorSide="right"
                 motion:dragDirection="dragRight" />
         </Transition>
 
@@ -74,7 +74,7 @@ IDE 에서 XML design 탭에 들어가서 바꿀수도 있다.
 
         <ConstraintSet android:id="@+id/end">
             <Constraint
-		            android:id="@+id/button"
+		android:id="@+id/button"
                 android:layout_width="64dp"
                 android:layout_height="64dp"
                 android:layout_marginEnd="8dp"
@@ -138,6 +138,8 @@ Constraint 로 모션 동작을 구성하는 요소 하나(뷰)의 위치와 속
 
 ### 축소 / 확대 화면 전환
 
+<img src="https://s3.us-west-2.amazonaws.com/secure.notion-static.com/e5c5d33f-f701-4404-81fb-b3fb2d2f336a/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20211205%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20211205T181925Z&X-Amz-Expires=86400&X-Amz-Signature=aee6410ece9c5566b0f19b6099e8d1b13d27daa0c9800b6198b8eb931441dc4b&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject" width="600" />
+
 스와이프로 모션을 트리거 하고, 축소된 화면이 확대 화면으로 Constraint가 변경되도록 설정을 해주었다.
 
 현재 축소화면이 start ConstrantSet 확대화면이 end ConstraintSet 에 해당된다.
@@ -164,8 +166,8 @@ Constraint 로 모션 동작을 구성하는 요소 하나(뷰)의 위치와 속
 // 축소화면 ConstraintSet
 <ConstraintSet android:id="@+id/start">
         
-				// 스와이프 가능한 영역에 해당하는 투명한 레이어
-				<Constraint
+	// 스와이프 가능한 영역에 해당하는 투명한 레이어
+	<Constraint
             android:id="@id/cl_container_stopwatch"
             android:layout_width="0dp"
             android:layout_height="56dp"
@@ -174,7 +176,7 @@ Constraint 로 모션 동작을 구성하는 요소 하나(뷰)의 위치와 속
             motion:layout_constraintEnd_toEndOf="parent"
             android:layout_marginEnd="60dp"/>
 
-				// 스톱워치 축소 뷰
+	// 스톱워치 축소 뷰
         <Constraint
             android:id="@+id/cl_stopwatch_small"
             android:layout_width="0dp"
@@ -184,7 +186,7 @@ Constraint 로 모션 동작을 구성하는 요소 하나(뷰)의 위치와 속
             motion:layout_constraintStart_toStartOf="parent"
             motion:layout_constraintTop_toTopOf="@+id/cl_container_stopwatch"
             />
-				// 스톱워치 확대 뷰
+        // 스톱워치 확대 뷰
         <Constraint
             android:id="@+id/fl_stopwatch_big"
             android:layout_width="0dp"
@@ -193,7 +195,7 @@ Constraint 로 모션 동작을 구성하는 요소 하나(뷰)의 위치와 속
             motion:layout_constraintStart_toStartOf="parent"
             motion:layout_constraintTop_toBottomOf="@+id/cl_container_stopwatch"
             />
-				// 하단 네비게이션
+        // 하단 네비게이션
         <Constraint
             android:id="@+id/nav_view"
             android:layout_width="0dp"
@@ -204,7 +206,7 @@ Constraint 로 모션 동작을 구성하는 요소 하나(뷰)의 위치와 속
             motion:layout_constraintRight_toRightOf="parent"
             motion:layout_constraintTop_toBottomOf="@+id/nav_host_fragment_activity_main"
             />
-				// 스톱워치 뒤에 표시되는 화면(프래그먼트 표시 용도)
+        // 스톱워치 뒤에 표시되는 화면(프래그먼트 표시 용도)
         <Constraint
             android:id="@+id/fl_fragment_container"
             motion:layout_constraintBottom_toTopOf="@id/cl_container_stopwatch"
@@ -224,8 +226,8 @@ Constraint 로 모션 동작을 구성하는 요소 하나(뷰)의 위치와 속
 // 확대화면 ConstraintSet
 <ConstraintSet android:id="@+id/end">
         
-				// 스와이프 가능한 영역에 해당하는 투명한 레이어
-				<Constraint
+      // 스와이프 가능한 영역에 해당하는 투명한 레이어
+      <Constraint
             android:id="@id/cl_container_stopwatch"
             android:layout_width="0dp"
             android:layout_height="300dp"
@@ -233,7 +235,7 @@ Constraint 로 모션 동작을 구성하는 요소 하나(뷰)의 위치와 속
             motion:layout_constraintEnd_toEndOf="parent"
             motion:layout_constraintStart_toStartOf="parent" />
 				
-				// 스톱워치 축소 뷰
+       // 스톱워치 축소 뷰
         <Constraint
             android:id="@+id/cl_stopwatch_small"
             android:layout_width="0dp"
@@ -243,7 +245,7 @@ Constraint 로 모션 동작을 구성하는 요소 하나(뷰)의 위치와 속
             motion:layout_constraintStart_toStartOf="@+id/cl_container_stopwatch"
             />
 
-				// 스톱워치 확대 뷰
+        // 스톱워치 확대 뷰
         <Constraint
             android:id="@+id/fl_stopwatch_big"
             android:layout_width="0dp"
@@ -255,7 +257,7 @@ Constraint 로 모션 동작을 구성하는 요소 하나(뷰)의 위치와 속
             motion:layout_constraintBottom_toBottomOf="parent"
             />
 
-				// 하단 네비게이션
+        // 하단 네비게이션
         <Constraint
             android:id="@+id/nav_view"
             android:layout_width="0dp"
@@ -265,7 +267,7 @@ Constraint 로 모션 동작을 구성하는 요소 하나(뷰)의 위치와 속
             motion:layout_constraintTop_toBottomOf="parent"
             />
 
-				// 스톱워치 뒤에 표시되는 화면(프래그먼트 표시 용도)
+        // 스톱워치 뒤에 표시되는 화면(프래그먼트 표시 용도)
         <Constraint
             android:id="@+id/fl_fragment_container"
             motion:layout_constraintBottom_toTopOf="@id/nav_view"
@@ -310,8 +312,7 @@ motionLayout.transitionToState(R.id.end_close)
 
 즉, start ConstraintSet 에서 stopwatchOnFlag의 여부에 따라서 스톱워치 축소화면의 visibility를 조절하면 된다.
 
-`stopwatchOnFlag` : true
-`stopwatchOnFlag` : false
+<img src="https://s3.us-west-2.amazonaws.com/secure.notion-static.com/991acd0c-1e51-4b81-ac12-b921cf2c8dda/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20211205%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20211205T182621Z&X-Amz-Expires=86400&X-Amz-Signature=bd94faf49f9518eb5c28f44077613bcc2ea6bbf72b7d82948d00d4b33ea2ed68&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject" width="600"/>
 
 ```kotlin
 viewModel.stopwatchOnFlag.observe(this) { flag ->
