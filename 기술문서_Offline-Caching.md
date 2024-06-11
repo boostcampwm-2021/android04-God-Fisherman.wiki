@@ -17,17 +17,21 @@ The most common use case is **to cache relevant pieces of data so that when the 
 - 반복되고 에러를 발생시키기 쉬운 보일러플레이트 코드를 최소화할 수 있도록 편리한 어노테이션 기능 제공
 - 마이그레이션 경로가 간소화됨
 
+<br/>
+
 ## Data Switching
 
 피드 데이터 캐싱 방식
 
-![그림1.jpg](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/273c1a5e-c519-435c-a813-95f06bf0ed18/%EA%B7%B8%EB%A6%BC1.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20211205%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20211205T182111Z&X-Amz-Expires=86400&X-Amz-Signature=9b472c556ba1b569d20344c8b0e78a58c76e75b8f853c309194874ad938a0e42&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22%25EA%25B7%25B8%25EB%25A6%25BC1.jpg%22&x-id=GetObject)
+![image](https://github.com/boostcampwm-2021/android04-God-Fisherman/assets/67893559/8f1ee108-2545-48d3-8b2d-39e90d262371)
 
 1. 뷰모델이 데이터 요청
 2. `Repository` 에서 네트워크 연결 여부 체크
 3. **Online**시 Remote(Firestore)에서 데이터를 가져온 후 로컬 DB에 캐시로 저장
     1. 기존에 저장된 캐시는 삭제
 4. **Offline**시 로컬 DB에 캐싱된 데이터를 가져와서 표시
+
+<br/>
 
 ## Glide
 
@@ -52,11 +56,15 @@ The keys used for active resources and the memory cache also differ slightly fro
 
 To generate the name of disk cache keys on disk, the individual elements of the keys are hashed to create a single String key, which is then used as the file name in the disk cache.
 
+<br/>
+
 ### 자원 관리
 
 > Glide’s disk and memory caches are LRU which means that they take increasingly more memory and/or disk space until they reach their limit at which point they will use at or near the limit continuously.
 > 
 - 디스크와 메모리 캐시는 LRU 방식이므로 한계에 도달할 때까지 지속적으로 메모리or디스크 공간을 차지
+
+<br/>
 
 ### 디스크 캐시
 
@@ -85,6 +93,8 @@ class GlideModule : AppGlideModule() {
     }
 }
 ```
+
+<br/>
 
 ## ExternalScope
 
