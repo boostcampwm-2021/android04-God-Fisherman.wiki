@@ -10,6 +10,8 @@ property animation, TransitionManger, CoordinatorLayout 의 혼합체라고 할 
 
 결론적으로, MotionLayout 은 , UI 구성요소 와 사용자가 실시간으로 상호작용하는 애니메이션 처리가 필요 할 때 적절한 선택지가 될 수 있다.
 
+<br/>
+
 ## MotionLayout 특징
 
 1. 검색 가능한 Transition(전환) 을 제공한다.
@@ -18,12 +20,15 @@ property animation, TransitionManger, CoordinatorLayout 의 혼합체라고 할 
     1. Transition이 동작하는 과정에서 key frame 단위로 뷰의 위치 및 속성을 지정할 수 있다. 
 3. 완전히 선언 가능한 형태이다.
     1. 복잡도에 상관없이 XML로 모든 transition에 대해 설명할 수 있다.
-    
+
+<br/>    
 
 ## MotionLayout 사용 시 고려사항
 
 > MotionLayout은 버튼 및 제목 표시줄과 같이 사용자가 상호작용하는 UI 요소의 이동, 크기 조절 및 애니메이션에 사용합니다. 앱의 모션은 단지 애플리케이션의 불필요한 특수 효과가 되어서는 안 됩니다.
 > 
+
+<br/>
 
 ## MotionLayout 적용해보기
 
@@ -42,6 +47,8 @@ property animation, TransitionManger, CoordinatorLayout 의 혼합체라고 할 
 ```
 
 IDE 에서 XML design 탭에 들어가서 바꿀수도 있다.
+
+<br/>
 
 ### 2. **MotionScene 만들기**
 
@@ -130,15 +137,19 @@ Constraint 로 모션 동작을 구성하는 요소 하나(뷰)의 위치와 속
 
 위치 및 View 속성 이외의 속성은 `<CustomAttribute>` 으로 설정할 수 있다.
 
+<br/>
+
 ### 3. 결과
 
 위에서 **선언한** MotionScene에 의하면 우측으로 스와이프 할 때 id="button" 에 해당하는 뷰가 우측으로 이동하게 된다.
+
+<br/>
 
 ## 그물잠에 적용된 MotionLayout 방식
 
 ### 축소 / 확대 화면 전환
 
-<img src="https://s3.us-west-2.amazonaws.com/secure.notion-static.com/e5c5d33f-f701-4404-81fb-b3fb2d2f336a/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20211205%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20211205T181925Z&X-Amz-Expires=86400&X-Amz-Signature=aee6410ece9c5566b0f19b6099e8d1b13d27daa0c9800b6198b8eb931441dc4b&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject" width="600" />
+<img src="https://github.com/boostcampwm-2021/android04-God-Fisherman/assets/67893559/556a1238-5430-4c92-ae38-34bbde0f3060" width="600" />
 
 스와이프로 모션을 트리거 하고, 축소된 화면이 확대 화면으로 Constraint가 변경되도록 설정을 해주었다.
 
@@ -284,6 +295,8 @@ Constraint 로 모션 동작을 구성하는 요소 하나(뷰)의 위치와 속
 
 그리고 축소 화면 뷰는 화면 상단으로 올라가고 0 height로 보이지 않게 된다. 그리고 하단 네비게이션도 화면 바닥으로 내려가기 때문에 보이지 않게된다.
 
+<br/>
+
 ### 축소화면 닫기
 
 현재 닫기 버튼을 누르면 축소화면이 사라지는 모션을 적용했다.
@@ -297,6 +310,8 @@ motionLayout.transitionToState(R.id.end_close)
 ```
 
 이 경우 닫기 버튼을 누르면 축소 화면이 화면 아래로 사라지는 모션이 동작하게 된다. 
+
+<br/>
 
 ### 모션 레이아웃 내의 뷰 속성 변경
 
@@ -312,7 +327,8 @@ motionLayout.transitionToState(R.id.end_close)
 
 즉, start ConstraintSet 에서 stopwatchOnFlag의 여부에 따라서 스톱워치 축소화면의 visibility를 조절하면 된다.
 
-<img src="https://s3.us-west-2.amazonaws.com/secure.notion-static.com/991acd0c-1e51-4b81-ac12-b921cf2c8dda/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20211205%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20211205T182621Z&X-Amz-Expires=86400&X-Amz-Signature=bd94faf49f9518eb5c28f44077613bcc2ea6bbf72b7d82948d00d4b33ea2ed68&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject" width="600"/>
+
+<img src="https://github.com/boostcampwm-2021/android04-God-Fisherman/assets/67893559/a79597c6-abf4-4204-80d2-2b4497eccfac" width="600"/>
 
 ```kotlin
 viewModel.stopwatchOnFlag.observe(this) { flag ->
