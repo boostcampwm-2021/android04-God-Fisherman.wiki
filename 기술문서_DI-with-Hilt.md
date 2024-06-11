@@ -1,12 +1,4 @@
-![Untitled](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/feaf0cd5-d8f6-4a9d-ac50-2e3ec4f0a2f3/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20211205%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20211205T181557Z&X-Amz-Expires=86400&X-Amz-Signature=c12e25951f41d14ccba2dfda32ff9e8973b41c65d395d054e2f10bb0128aee9a&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject)
-
 ## 의존 항목이란
-
----
-
-![출처 : [https://developer.android.com/training/dependency-injection?hl=ko](https://developer.android.com/training/dependency-injection?hl=ko)](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/d8dc08bd-3885-4cf1-860a-d09c229e8999/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20211205%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20211205T181744Z&X-Amz-Expires=86400&X-Amz-Signature=1754029dbd0d9ab39bc6bcd9393fed7720b3975ca0861ffd2d45f3b68a35278e&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject)
-
-출처 : [https://developer.android.com/training/dependency-injection?hl=ko](https://developer.android.com/training/dependency-injection?hl=ko)
 
 클래스에는 흔히 다른 클래스 참조가 필요하다. 이처럼 클래스 내부에 필요한 클래스를 **의존 **항목**이라고 한다.
 
@@ -18,13 +10,9 @@
 
 3 번이 의존성(의존 항목) 주입 (Dependency Injection) 에 해당한다.
 
+<br/>
+
 ## DI 의 장점
-
----
-
-![출처 : [https://developer.android.com/training/dependency-injection?hl=ko](https://developer.android.com/training/dependency-injection?hl=ko)](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/50c0282a-43d3-48ba-a8e7-62f43f569227/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20211205%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20211205T181858Z&X-Amz-Expires=86400&X-Amz-Signature=762bf33f4c0dc7812f42f8740e57c486a5fb3243953b37fcbda2cff22f24e503&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject)
-
-출처 : [https://developer.android.com/training/dependency-injection?hl=ko](https://developer.android.com/training/dependency-injection?hl=ko)
 
 1. **재사용이 쉽다**
     1. 클래스 내부에서 인스턴스를 직접 생성하는 경우에, 다른 인스턴스를 의존하도록 만들기 위해서는 클래스를 다시 만들어야한다. 하지만 의존성을 주입을 받게되면 예를 들어 A 인터페이스를 주입받는 경우, A 인터페이스를 구현하는 다양한 구현체에 대한 의존성을 주입받도록 클래스를 재사용 할 수 있다.
@@ -33,9 +21,10 @@
 3. **리팩터링이 쉽다**
     1. 의존성이 클래스 내부 구현으로 숨겨지는 것이 아니라 외부로 드러나기 때문에 확인 및 수정이 간단하다.
 
+<br/>
+
 ## DI 방법
 
----
 
 라이브러리를 사용하지 않고 의존성을 직접 생성해서 주입할 수도 있고, 라이브러리를 사용하는 방법이 있다.
 
@@ -53,9 +42,9 @@ object ServiceLocator {
 val person = Person(ServiceLocator.getProtein())
 ```
 
-## 왜 DI 라이브러리를  사용하는가
+<br/>
 
----
+## 왜 DI 라이브러리를  사용하는가
 
 수동으로 의존성을 주입하는 경우의 문제점
 
@@ -66,9 +55,10 @@ val person = Person(ServiceLocator.getProtein())
 
 DI 라이브러리를 사용하면 의존성을 생성하고 제공하는 프로세스를 자동화하여 이 문제를 해결할 수 있게 된다.
 
+<br/>
+
 ## 왜 하필 Hilt 인가?
 
----
 
 DI 라이브러리는 두가지로 분류할 수 있다.
 
@@ -96,9 +86,10 @@ DI 라이브러리로 다음과 같은 선택지가 있다.
 
 굳이 이유를 만들자면 DI 라이브러리를 처음 사용해보는 입장에서 **빠르게 학습 / 적용이 가능하고**, **컴파일 시 에러를 확인**할 수 있는 Hilt 를 사용하는 것이 최선의 선택이었다고 할 수 있음.
 
+<br/>
+
 ## Hilt 맛보기
 
----
 
 Hilt를 사용하는 앱은 `@HiltAndroidApp`으로 애너테이션이 지정된 `Application` 클래스를 포함해야 한다
 
@@ -213,9 +204,9 @@ object AnalyticsModule {
 }
 ```
 
-## Hilt 컴포넌트
+<br/>
 
----
+## Hilt 컴포넌트
 
 Android 클래스마다 연관된 Hilt 컴포넌트가 있다. 이는 Module 의 @InstallIn 애너테이션에서 참조가능한 그 녀석들이다.
 
@@ -229,18 +220,18 @@ Android 클래스마다 연관된 Hilt 컴포넌트가 있다. 이는 Module 의
 @AndroidEntryPoint
 class TestActivity : AppCompatActivity() { ... }
 ```
-
-![Untitled](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/fbb7f860-9a48-4100-a1a4-ac84efa449b4/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20211205%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20211205T181941Z&X-Amz-Expires=86400&X-Amz-Signature=429c3f62144c96b175eff4bedb842b51d829de0d9dd137b46dcbd3d02df5ab3d&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject)
+![image](https://github.com/boostcampwm-2021/android04-God-Fisherman/assets/67893559/ed511f5c-fa5c-460b-b6f1-8dbe37dacca8)
 
 Hilt는 해당 Android 클래스의 lifecycle 에 따라 생성된 컴포넌트 클래스의 인스턴스를 자동으로 만들고 제거한다.
 
-![Untitled](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/41c20718-f7e0-4cb6-83de-7416f82ecb6a/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20211205%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20211205T181959Z&X-Amz-Expires=86400&X-Amz-Signature=303c9ed160d26910ab64abb3932aaf5c8d759e749be0fee641c5a54c13eb8405&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject)
+![image](https://github.com/boostcampwm-2021/android04-God-Fisherman/assets/67893559/2d416e0a-efbf-4a90-a65c-983be1f152d3)
+
 
 기본적으로 Hilt의 모든 의존성 바인딩은 스코프가 지정되지 않는다. 즉, 앱이 의존성을 요청할 때마다 Hilt는 필요한 유형의 인스턴스를 새로 생성한다. 
 
 하지만 Hilt는 의존성 바인딩을 특정 컴포넌트의 스코프로 지정할 수도 있습니다. 즉, 컴포넌트의 스코프동안 해당 의존성 바인딩에 대항 요청이 들어오면, 동일한 의존성 인스턴스를 공유하게 된다.
 
-![Untitled](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/09f77d62-8f11-48ca-a3fb-253385bd0c05/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20211205%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20211205T182012Z&X-Amz-Expires=86400&X-Amz-Signature=f011ad251e73af4eb1fd7b6ff37926a39dc659d45fe5647ff8b2d5af0984eb27&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject)
+![image](https://github.com/boostcampwm-2021/android04-God-Fisherman/assets/67893559/e03999f7-acdc-4d8e-b434-58f97e7cab1b)
 
 ```kotlin
 @ActivityScoped
@@ -255,4 +246,4 @@ Hilt 컴포넌트는 계층 구조를 가진다.
 
 컴포넌트에 모듈을 설치하면 이 컴포넌트의 다른 바인딩 또는 계층 구조에서 하위 컴포넌트에 설치된 모듈의 바인딩에 액세스할 수 있다고한다.
 
-![Untitled](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/5911f438-7466-41f1-8cbe-335f8e2096c5/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20211205%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20211205T182024Z&X-Amz-Expires=86400&X-Amz-Signature=553b0b8ffff2c00ff00fde5d35ed70edb34f116a5c47452dd41977488d6332e9&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject)
+![image](https://github.com/boostcampwm-2021/android04-God-Fisherman/assets/67893559/4e1cbcd8-163d-45c9-b8e7-f62df686b953)
